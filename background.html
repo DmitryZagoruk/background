@@ -3,21 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFFFFF">
 <title>Дмитрий Загорук — маркетинг, который окупается</title>
 <meta name="description" content="Сайты, анимационные ролики, вебинарные воронки и аудит маркетинга для малого бизнеса. Маркетолог и предприниматель.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
-  --cobalt:#0F7A4E; --cobalt-deep:#15211C; --hero:#15211C; --paper:#F2F3EE; --ink:#14191A;
-  --muted:#59615D; --line:#D9DDD5; --signal:#5BE3A6; --surface:#FFFFFF;
-  --bg:var(--paper); --fg:var(--ink);
+  --cobalt:#4149F2; --cobalt-deep:#111111; --hero:#FFFFFF; --paper:#FFFFFF; --ink:#111111;
+  --muted:#5E616E; --line:#E3E4EA; --signal:#4149F2; --surface:#F3F4F8;
+  --bg:var(--paper); --fg:var(--ink); --dark:#111111; --soft:#C9CCFB; --on-dark:#A9ADFF;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){--bg:#0D1311;--fg:#EEF0F7;--muted:#A0A6BD;--line:#26332D;--surface:#16201C;--cobalt:#3DCB8C;--cobalt-deep:#0B1310}
-}
-:root[data-theme="dark"]{--bg:#0D1311;--fg:#EEF0F7;--muted:#A0A6BD;--line:#26332D;--surface:#16201C;--cobalt:#3DCB8C;--cobalt-deep:#0B1310}
 
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -26,7 +23,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1160px;margin:0 auto;padding:0 16px}
 @media (min-width:720px){.wrap{padding:0 32px}}
-h1,h2,h3{font-family:"Unbounded",sans-serif;line-height:1.05;letter-spacing:-.015em}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.05;letter-spacing:-.015em}
 h2{font-size:clamp(30px,5.4vw,56px);font-weight:800;margin-bottom:16px;max-width:18ch}
 .lead{color:var(--muted);max-width:58ch;font-size:18px}
 section{padding:96px 0;position:relative}
@@ -42,7 +39,7 @@ section{padding:96px 0;position:relative}
 .glow{position:absolute;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(91,227,166,.18),rgba(91,227,166,0) 65%);pointer-events:none;transform:translate(-50%,-50%);left:70%;top:40%;transition:left .6s ease-out,top .6s ease-out;z-index:1}
 .hero .wrap{position:relative;z-index:3;padding-top:24px;padding-bottom:56px;flex:1;display:flex;flex-direction:column;width:100%}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.logo{font-family:"Unbounded",sans-serif;font-weight:600;font-size:15px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:15px;text-decoration:none;display:flex;align-items:center;gap:10px}
 .logo i{width:12px;height:12px;border-radius:50%;background:var(--signal);display:inline-block;animation:blink 2s infinite}
 @keyframes blink{50%{transform:scale(.6);opacity:.6}}
 .top nav{display:flex;gap:22px;font-size:15px}
@@ -73,7 +70,7 @@ section{padding:96px 0;position:relative}
 .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
 .proof{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:56px;opacity:0;animation:fade .8s 1.2s forwards}
 @media (min-width:860px){.proof{grid-template-columns:repeat(4,1fr)}}
-.proof b{font-family:"Unbounded",sans-serif;font-weight:800;font-size:clamp(28px,3.4vw,40px);display:block;line-height:1.1}
+.proof b{font-family:"Playfair Display",Georgia,serif;font-weight:800;font-size:clamp(28px,3.4vw,40px);display:block;line-height:1.1}
 .proof span{font-size:14px;color:rgba(255,255,255,.78)}
 .hero svg.curve{position:absolute;right:-60px;bottom:120px;width:min(820px,120%);height:auto;z-index:2;pointer-events:none}
 .curve path{stroke-dasharray:1500;stroke-dashoffset:1500;animation:draw 2.6s .5s cubic-bezier(.6,.1,.2,1) forwards}
@@ -101,7 +98,7 @@ section{padding:96px 0;position:relative}
 .facts span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--cobalt);margin-right:8px;vertical-align:1px}
 /* ---------- MARQUEE ---------- */
 .marquee{background:var(--signal);color:#12152A;overflow:hidden;white-space:nowrap;padding:18px 0;border-block:2px solid #12152A}
-.mq{display:inline-flex;gap:48px;animation:mq 32s linear infinite;font-family:"Unbounded",sans-serif;font-weight:600;font-size:clamp(17px,2vw,22px)}
+.mq{display:inline-flex;gap:48px;animation:mq 32s linear infinite;font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(17px,2vw,22px)}
 .mq span{display:inline-flex;align-items:center;gap:48px}
 .mq span::after{content:"";width:10px;height:10px;background:#12152A;border-radius:50%}
 @keyframes mq{to{transform:translateX(-50%)}}
@@ -197,7 +194,7 @@ section{padding:96px 0;position:relative}
 .fbar:nth-child(3) .fill{transition-delay:.5s;background:var(--signal);border-color:#2FB57A}
 .fbar .lbl{position:relative;z-index:2;height:100%;display:flex;justify-content:space-between;align-items:center;padding:0 20px;font-weight:600;color:var(--fg)}
 
-.fbar .lbl b{font-family:"Unbounded",sans-serif;font-size:24px}
+.fbar .lbl b{font-family:"Playfair Display",Georgia,serif;font-size:24px}
 .leak{margin-top:14px;display:flex;gap:12px;align-items:center;color:#E5484D;font-weight:600;font-size:16px}
 .leak::before{content:"";width:14px;height:14px;border-radius:50%;background:#E5484D;animation:ping2 1.6s infinite}
 @keyframes ping2{0%{box-shadow:0 0 0 0 rgba(229,72,77,.6)}80%{box-shadow:0 0 0 12px rgba(229,72,77,0)}}
@@ -222,7 +219,7 @@ section{padding:96px 0;position:relative}
 .reel-card{background:linear-gradient(165deg,#1F3A2E,#0D1612);color:#fff;padding:24px;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
 .reel-card:hover{transform:translateY(-4px)}
 .reel-card .play{position:absolute;top:24px;left:24px}
-.v-num{font-family:"Unbounded",sans-serif;font-weight:900;font-size:clamp(40px,5vw,56px);line-height:1;color:var(--signal)}
+.v-num{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:clamp(40px,5vw,56px);line-height:1;color:var(--signal)}
 .v-cap{margin-top:8px;color:rgba(255,255,255,.82);font-size:15px}
 .v-link{margin-top:16px;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px}
 .yt{aspect-ratio:16/9;background:#0D1612}
@@ -241,7 +238,7 @@ section{padding:96px 0;position:relative}
 .lcard{display:flex;flex-direction:column;gap:6px;padding:24px;border-radius:20px;background:var(--surface);border:1px solid var(--line);text-decoration:none;transition:border-color .25s,transform .3s cubic-bezier(.2,.8,.2,1)}
 .lcard:hover{border-color:var(--cobalt);transform:translateY(-3px)}
 .lcard .dom{font-size:14px;color:var(--cobalt);font-weight:600}
-.lcard b{font-family:"Unbounded",sans-serif;font-size:19px;font-weight:800;line-height:1.2}
+.lcard b{font-family:"Playfair Display",Georgia,serif;font-size:19px;font-weight:800;line-height:1.2}
 .lcard span:last-child{color:var(--muted);font-size:15px}
 /* ---------- CASES ---------- */
 .cases{margin-top:48px;display:grid;gap:22px}
@@ -253,7 +250,7 @@ section{padding:96px 0;position:relative}
 .case p+p{margin-top:12px}
 .nums{display:grid;grid-template-columns:repeat(2,1fr);gap:26px 20px;margin-top:26px}
 @media (min-width:860px){.nums{margin-top:0;align-content:center}}
-.num b{font-family:"Unbounded",sans-serif;font-weight:900;font-size:clamp(30px,4.4vw,52px);color:var(--cobalt);display:block;line-height:1}
+.num b{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:clamp(30px,4.4vw,52px);color:var(--cobalt);display:block;line-height:1}
 .num span{font-size:15px;color:var(--muted);display:block;margin-top:6px}
 .num.w b{font-size:clamp(22px,2.6vw,32px);font-weight:800}
 .case .tools{grid-column:1/-1;margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
@@ -270,7 +267,7 @@ section{padding:96px 0;position:relative}
 .biz .tagl{font-size:14px;color:var(--signal);font-weight:600}
 .biz h3{font-size:24px;font-weight:800;margin:12px 0 12px}
 .biz p{color:rgba(255,255,255,.82);font-size:16px}
-.biz b.big{display:block;font-family:"Unbounded",sans-serif;font-size:46px;font-weight:900;margin-top:18px;color:#fff}
+.biz b.big{display:block;font-family:"Playfair Display",Georgia,serif;font-size:46px;font-weight:900;margin-top:18px;color:#fff}
 .biz small{color:rgba(255,255,255,.7);font-size:14px}
 
 /* ---------- TIMELINE ---------- */
@@ -329,7 +326,7 @@ section{padding:96px 0;position:relative}
 .steps{display:grid;gap:16px;margin-top:44px}
 @media (min-width:860px){.steps{grid-template-columns:repeat(4,1fr)}}
 .step{padding:26px;border-radius:20px;background:var(--surface);border:1px solid var(--line)}
-.step .n{font-family:"Unbounded",sans-serif;font-weight:900;font-size:40px;color:var(--cobalt);line-height:1}
+.step .n{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:40px;color:var(--cobalt);line-height:1}
 .step h3{font-size:19px;font-weight:600;margin:14px 0 8px}
 .step p{color:var(--muted);font-size:16px}
 
@@ -355,18 +352,14 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
 }
 
 /* ---------- TOUR (animated funnel diagram) ---------- */
-.tour{margin-top:40px;border-radius:24px;overflow:hidden;background:#EEF1EC;border:1px solid var(--line);position:relative}
-:root[data-theme="dark"] .tour{background:#101815}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tour{background:#101815}}
+.tour{margin-top:40px;border-radius:24px;overflow:hidden;background:#F3F4F8;border:1px solid var(--line);position:relative}
 .tour-stage{position:relative;aspect-ratio:16/9;min-height:300px}
 .tour svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .tour .face-top{fill:var(--surface);stroke:var(--line)}
-.tour .face-l{fill:#D5DCD3}.tour .face-r{fill:#C2CBC0}
-:root[data-theme="dark"] .tour .face-l{fill:#1D2A25}:root[data-theme="dark"] .tour .face-r{fill:#15201C}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tour .face-l{fill:#1D2A25}:root:not([data-theme="light"]) .tour .face-r{fill:#15201C}}
+.tour .face-l{fill:#DCDEE8}.tour .face-r{fill:#C9CCDA}
 .tour .node{transition:opacity .6s}
 .tour .node text{font:600 13px "Golos Text",sans-serif;fill:var(--fg)}
-.tour .node .ic{font:800 15px "Unbounded",sans-serif;fill:var(--cobalt)}
+.tour .node .ic{font:800 15px "Playfair Display",Georgia,serif;fill:var(--cobalt)}
 .tour .grid line{stroke:var(--line);stroke-width:1}
 .tour .pipe{fill:none;stroke-width:3;stroke-linecap:round;opacity:.35;transition:opacity .6s}
 .tour .dot{transition:opacity .6s}
@@ -394,16 +387,16 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
 .tour-legend b{color:var(--fg);font-weight:700}
 .tour-cap{padding:22px 20px 18px;position:relative;z-index:2}
 @media (min-width:860px){.tour-cap{position:absolute;left:0;bottom:50px;max-width:600px;padding:40px 60px 6px 28px;background:radial-gradient(120% 100% at 0 100%,var(--tourbg) 55%,transparent 100%)}}
-.tour{--tourbg:#EEF1EC}:root[data-theme="dark"] .tour{--tourbg:#101815}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .tour{--tourbg:#101815}}
+.tour{--tourbg:#F3F4F8}
 .tour-cap .stepn{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);margin-bottom:8px}
 .tour-cap .stepn::before{content:"";width:34px;height:3px;background:var(--cobalt);border-radius:2px}
 .tour-cap h3{font-size:clamp(24px,3.4vw,40px);font-weight:900;margin-bottom:10px}
 .tour-cap p{font-size:15px;color:var(--muted);max-width:46ch;min-height:4.6em}
 .tour-cap .stat{display:inline-flex;gap:8px;align-items:baseline;margin-top:8px;font-size:14px;color:var(--muted)}
-.tour-cap .stat b{font:900 22px "Unbounded",sans-serif;color:var(--cobalt)}
+.tour-cap .stat b{font:900 22px "Playfair Display",Georgia,serif;color:var(--cobalt)}
 .tour-cap.swap h3,.tour-cap.swap p,.tour-cap.swap .stat{animation:capin .55s cubic-bezier(.2,.7,.2,1)}
 @keyframes capin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.tour-bar{background:#121A17;color:#fff;display:flex;align-items:center;gap:14px;padding:10px 16px;position:relative;z-index:3}
+.tour-bar{background:#111111;color:#fff;display:flex;align-items:center;gap:14px;padding:10px 16px;position:relative;z-index:3}
 .tour-bar button{background:none;border:0;color:#fff;cursor:pointer;font:inherit;font-size:13px;opacity:.85;padding:4px 6px;border-radius:6px}
 .tour-bar button:hover{opacity:1;background:rgba(255,255,255,.08)}
 .tour-bar .pp{width:30px;height:30px;font-size:15px;opacity:1}
@@ -426,17 +419,230 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
 .con li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:var(--cobalt)}
 .con .cf{margin-top:auto;padding-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;border-top:1px dashed var(--line)}
 .con .cf{margin-top:22px}
-.con .cf b{font:900 26px "Unbounded",sans-serif;color:var(--cobalt);display:block;line-height:1}
+.con .cf b{font:900 26px "Playfair Display",Georgia,serif;color:var(--cobalt);display:block;line-height:1}
 .con .cf span{font-size:13px;color:var(--muted);display:block;margin-top:4px}
 .con .src{font-size:12px;color:var(--muted);margin-top:14px}
 .con .src a{color:var(--cobalt)}
+.diploma{display:inline-flex;align-items:center;gap:14px;margin-top:14px;padding:10px 16px 10px 10px;background:var(--surface);border:1px solid var(--line);border-radius:14px;text-decoration:none;color:inherit;font-size:15px;transition:transform .2s}.diploma:hover{transform:translateY(-2px)}.diploma img{width:72px;height:auto;border-radius:6px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.tl-collapsed .tl-extra{display:none}.tl-toggle{margin:8px 0 0 216px;font:inherit;font-weight:600;padding:12px 22px;border-radius:999px;border:1px solid var(--line);background:var(--surface);cursor:pointer}@media (max-width:859px){.tl-toggle{margin-left:36px}}.tech-grid{grid-template-columns:1fr!important}@media (min-width:860px){.tech-list{grid-template-columns:1fr 1fr}}@media (min-width:860px){.cons-one{grid-template-columns:1fr;max-width:640px}}
+
+/* ===== REDESIGN: studio white / black / electric blue ===== */
+h1,h2,h3{font-variant-numeric:lining-nums}
+h1,h2{font-weight:700;letter-spacing:-.02em}
+.hero{color:var(--fg);min-height:auto}
+.hero .wrap{padding-bottom:72px}
+.logo{font-family:"Golos Text",sans-serif;font-weight:600}
+.logo i{background:var(--cobalt)}
+.hero-body{display:grid;gap:40px;align-items:end;padding-top:72px}
+@media (min-width:980px){.hero-body{grid-template-columns:1fr 340px;gap:56px}}
+.hero h1{font-size:clamp(44px,8vw,96px);line-height:1}
+.status{background:var(--surface);color:var(--fg)}
+.status::before,.live::before{background:var(--cobalt);animation:pingb 1.8s infinite}
+@keyframes pingb{0%{box-shadow:0 0 0 0 rgba(65,73,242,.5)}70%{box-shadow:0 0 0 10px rgba(65,73,242,0)}100%{box-shadow:0 0 0 0 rgba(65,73,242,0)}}
+.rot-list b{color:var(--cobalt)}
+.hero .sub{color:var(--muted)}
+.btn-signal{background:var(--cobalt);color:#fff}
+.btn-signal:hover{background:#2F37D8}
+.btn-ghost{border-color:var(--fg);color:var(--fg)}
+.btn-ghost:hover{border-color:var(--fg);background:var(--surface)}
+.proof{border-top:1px solid var(--fg);padding-top:22px}
+.proof b{font-weight:700}
+.proof span{color:var(--muted)}
+.board{background:var(--cobalt);color:#fff;border-radius:24px;padding:22px 22px 10px;opacity:0;animation:fade .8s 1.3s forwards}
+@media (max-width:979px){.board{display:none}}
+.b-head{display:flex;justify-content:space-between;font-size:13px;color:rgba(255,255,255,.75);padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.25)}
+.b-live{display:inline-flex;align-items:center;gap:6px}
+.b-live::before{content:"";width:7px;height:7px;border-radius:50%;background:#fff;animation:blink 2s infinite}
+.b-row{display:grid;grid-template-columns:10px 1fr;column-gap:12px;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.b-row:last-child{border-bottom:0}
+.b-row i{width:8px;height:8px;border-radius:50%;background:#fff;margin-top:8px;grid-row:span 2}
+.b-row b{font-family:"Playfair Display",Georgia,serif;font-size:21px;font-weight:600;line-height:1.2}
+.b-row span{font-size:14px;color:rgba(255,255,255,.8)}
+.marquee{background:var(--dark);color:#fff;border-color:var(--dark)}
+.mq span::after{background:var(--cobalt)}
+/* about route */
+.route{list-style:none;display:grid;gap:0;margin-top:26px;counter-reset:r}
+@media (min-width:720px){.route{grid-template-columns:repeat(4,1fr)}}
+.route li{position:relative;padding:16px 18px 16px 0}
+@media (min-width:720px){.route li{border-top:2px solid var(--fg);padding:16px 22px 0 0}
+  .route li::after{content:"";position:absolute;top:-7px;right:12px;width:12px;height:12px;border-top:2px solid var(--fg);border-right:2px solid var(--fg);transform:rotate(45deg)}
+  .route li:last-child{border-top-color:var(--cobalt)}.route li:last-child::after{display:none}}
+@media (max-width:719px){.route li{border-left:2px solid var(--fg);padding-left:18px}.route li:last-child{border-left-color:var(--cobalt)}}
+.route .r-y{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
+.route b{display:block;font-size:17px;line-height:1.3}
+.route small{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+.route li:last-child b{color:var(--cobalt)}
+.facts span{background:var(--surface);border-color:transparent}
+/* services */
+.card{background:var(--surface);border-color:transparent}
+.card.big .kicker{color:rgba(255,255,255,.8)}
+.orb{border-color:rgba(255,255,255,.45)}.orb::after{background:#fff}
+.chain{list-style:none;display:flex;flex-wrap:wrap;gap:10px 0;margin-top:26px;align-items:center}
+.chain li{background:#fff;color:var(--fg);border-radius:999px;padding:9px 16px;font-size:15px;font-weight:600;position:relative;margin-right:30px}
+.chain li:not(:last-child)::after{content:"";position:absolute;right:-22px;top:50%;width:14px;height:2px;background:#fff}
+.chain li:not(:last-child)::before{content:"";position:absolute;right:-23px;top:50%;width:7px;height:7px;margin-top:-3px;border-top:2px solid #fff;border-right:2px solid #fff;transform:rotate(45deg)}
+.chain li:last-child{background:var(--dark);color:#fff;margin-right:0}
+/* dark blocks: lighter blue for accents */
+.quiz,.owner,.tech,.reel-card,.tour-bar{--signal:var(--on-dark)}
+.quiz{background:var(--dark)}
+.q-opt:hover,.q-opt.picked{background:rgba(169,173,255,.14)}
+.lcard,.case,.con,.step{border-color:transparent}
+/* funnel */
+.fbar{background:var(--surface);border-color:transparent}
+.fbar .fill{background:rgba(65,73,242,.14);border-right-color:var(--cobalt)}
+.fbar:nth-child(3) .fill{background:rgba(65,73,242,.3);border-color:var(--cobalt)}
+.fbar .lbl b{font-weight:700}
+/* works */
+.reel-card{background:var(--cobalt)}
+.v-num{color:#fff;font-weight:700}
+.play{background:#fff}.play::after{border-left-color:var(--cobalt)}
+.yt{background:var(--dark)}
+.lcard b{font-weight:700}
+/* cases: было -> сделал -> стало */
+.case2{background:var(--surface);border-radius:24px;padding:28px 22px}
+@media (min-width:860px){.case2{padding:40px 44px}}
+.case2 .who{font-size:15px;color:var(--cobalt);font-weight:600;margin-bottom:8px}
+.case2 h3{font-size:clamp(24px,3vw,34px);font-weight:700;margin-bottom:26px}
+.bss{display:grid;gap:14px}
+@media (min-width:860px){.bss{grid-template-columns:1fr 1.5fr 1.2fr;gap:44px}}
+.b-col{position:relative;background:#fff;border-radius:18px;padding:20px}
+@media (min-width:860px){.b-col:not(:last-child)::after{content:"";position:absolute;right:-30px;top:50%;width:16px;height:16px;margin-top:-8px;border-top:2px solid var(--fg);border-right:2px solid var(--fg);transform:rotate(45deg)}}
+@media (max-width:859px){.b-col:not(:last-child)::after{content:"";position:absolute;left:50%;bottom:-13px;width:12px;height:12px;margin-left:-6px;border-bottom:2px solid var(--fg);border-right:2px solid var(--fg);transform:rotate(45deg);background:var(--surface)}}
+.b-l{display:block;font-size:13px;color:var(--muted);margin-bottom:8px}
+.b-col>b{display:block;font:700 clamp(40px,5vw,60px)/1 "Playfair Display",Georgia,serif;font-variant-numeric:lining-nums}
+.b-col>b.w{font-size:clamp(28px,3vw,36px)}
+.b-col small{display:block;font-size:15px;color:var(--muted);margin-top:8px}
+.b-col.end{background:var(--cobalt);color:#fff}
+.b-col.end .b-l,.b-col.end small{color:rgba(255,255,255,.8)}
+.b-col ul{list-style:none;display:grid;gap:8px;font-size:15px}
+.b-col li{padding-left:18px;position:relative}
+.b-col li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--cobalt)}
+.mini{display:grid;gap:4px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.3);font-size:14px}
+.mini b{font-size:17px}
+.case2 .tools{margin-top:22px;display:flex;flex-wrap:wrap;gap:8px}
+.case2 .tools span{background:#fff;border-radius:999px;padding:5px 12px;font-size:14px;color:var(--muted)}
+.con{background:var(--surface)}
+.con .cf b{font-weight:700}
+/* owner */
+.biz{border-color:rgba(255,255,255,.16)}
+.biz b.big{font-weight:700;color:#fff}
+/* gantt */
+.gantt{margin-top:40px;display:grid;gap:6px}
+.g-axis{display:grid;grid-template-columns:repeat(4,1fr);font-size:13px;color:var(--muted);margin-left:0;border-bottom:1px solid var(--line);padding-bottom:6px}
+.g-axis span{border-left:1px solid var(--line);padding-left:8px}
+.g-row{display:grid;gap:4px;align-items:center}
+@media (min-width:860px){.g-axis{margin-left:260px}.g-row{grid-template-columns:260px 1fr;gap:0}}
+.g-name{font-size:15px;line-height:1.25;padding-right:16px}
+.g-name b{font-weight:600}
+.g-name em{font-style:normal;color:var(--muted);font-size:13px;margin-left:8px}
+@media (min-width:860px){.g-name em{display:block;margin-left:0}}
+.g-track{position:relative;height:26px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 25%);border-radius:4px}
+.g-track i{position:absolute;top:3px;bottom:3px;left:calc(var(--s)/48*100%);width:max(10px,calc((var(--e) - var(--s))/48*100%));background:var(--soft);border-radius:999px;transform-origin:left;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.g-row.own .g-track i{background:var(--dark)}
+.g-row.now .g-track i{background:var(--cobalt)}
+.g-track i.open{border-radius:999px 0 0 999px}
+.g-track i.open::after{content:"";position:absolute;right:-7px;top:50%;width:10px;height:10px;margin-top:-5px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);color:inherit}
+.g-row.now .g-track i.open::after{color:var(--cobalt)}.g-row.own .g-track i.open::after{color:var(--dark)}
+.g-track .mark{position:absolute;top:50%;left:calc(var(--m)/48*100%);width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#fff;border:3px solid var(--dark);text-decoration:none;z-index:1}
+.gantt.rv:not(.in) .g-track i{transform:scaleX(0)}
+.g-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:14px;color:var(--muted)}
+.g-legend span{display:inline-flex;align-items:center;gap:8px}
+.g-legend span::before{content:"";width:22px;height:10px;border-radius:999px;background:var(--soft)}
+.g-legend .own::before{background:var(--dark)}.g-legend .now::before{background:var(--cobalt)}
+.g-legend .mk::before{width:10px;height:10px;background:#fff;border:3px solid var(--dark)}
+.diploma{display:flex;width:fit-content;max-width:100%;margin-top:24px;background:var(--surface);border-color:transparent;line-height:1.4}
+.tl-toggle{display:block}
+.tech .live::before{background:var(--on-dark)}
+.diploma b{font-weight:600}
+.tl-collapsed{display:none}
+.tl{margin-top:28px}
+.tl-toggle{margin:22px 0 0 0!important;background:#fff;border:1.5px solid var(--fg)}
+.tl-res li{border-color:transparent;border-left-color:var(--cobalt)}
+/* tech */
+.tech{background:var(--dark);color:#fff}
+.tech .lead{color:rgba(255,255,255,.72)}
+.pipe{background:#1B1B21;border-color:#2C2C35}
+.pipe-track::before{background:repeating-linear-gradient(90deg,#3A3A46 0 8px,transparent 8px 14px)}
+.pnode{background:#22222A;border-color:#33333E;padding:16px}
+.pnode i{color:#7C7F8C}
+.pnode b{font-size:18px}
+.pnode small{display:block;margin-top:8px;line-height:1.55;color:#B4B7C6}
+.pnode.on{border-color:var(--on-dark);background:rgba(169,173,255,.1)}
+.pnode.on i{color:var(--on-dark)}
+.pdot{background:var(--on-dark);box-shadow:0 0 0 6px rgba(169,173,255,.18),0 0 24px var(--on-dark)}
+.pipe-log{color:#D9DBE8;border-color:#2C2C35}
+.pipe-log .t{color:#7C7F8C}.pipe-log .ok{color:var(--on-dark)}
+.pipe-log{min-height:4.4em}
+.b-head{color:rgba(255,255,255,.92)}
+.tech-note{margin-top:22px;color:rgba(255,255,255,.72);max-width:62ch}
+/* process: line with arrows */
+.steps{gap:0 28px}
+.step{background:none;border:0;border-top:2px solid var(--fg);border-radius:0;padding:18px 0 0;position:relative}
+@media (min-width:860px){.step:not(:last-child)::after{content:"";position:absolute;top:-8px;right:-26px;width:12px;height:12px;border-top:2px solid var(--fg);border-right:2px solid var(--fg);transform:rotate(45deg)}}
+.step:last-child{border-top-color:var(--cobalt)}
+.step .n{font-weight:700;font-size:36px}
+@media (max-width:859px){.step{margin-bottom:18px}}
+/* contact */
+.contact{background:var(--cobalt);color:#fff}
+.contact h2{font-weight:700}
+.contact .btn{background:#fff;color:var(--cobalt)}
+.contact .btn.alt{background:transparent;color:#fff;border-color:#fff}
+@media (prefers-reduced-motion:reduce){.board{opacity:1}.gantt.rv:not(.in) .g-track i{transform:none}}
+
+/* ===== creatives in works cards ===== */
+.lcard.has-art{padding:0;overflow:hidden;gap:0}
+.lcard.has-art>span,.lcard.has-art>b{padding:0 24px}
+.lcard.has-art .dom{padding-top:20px;margin-bottom:6px}
+.lcard.has-art>span:last-child{padding-bottom:24px;margin-top:6px}
+.art{height:190px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.art svg{width:100%;height:100%}
+.a-ply{background:var(--dark)}
+.a-ply .sh{transition:transform .5s cubic-bezier(.2,.8,.2,1);transform:translateY(0)}
+.lcard:hover .a-ply .sh{transform:translateY(calc(var(--i) * -5px))}
+.a-web{background:var(--cobalt);align-items:flex-end}
+.brw{width:78%;height:82%;background:#fff;border-radius:12px 12px 0 0;padding:0 16px;transition:transform .5s cubic-bezier(.2,.8,.2,1);transform:translateY(10px)}
+.lcard:hover .brw{transform:none}
+.brw-bar{display:flex;gap:5px;align-items:center;height:30px;border-bottom:1px solid var(--line);margin:0 -16px 12px;padding:0 12px}
+.brw-bar i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.brw-bar span{margin-left:10px;flex:1;background:var(--surface);border-radius:999px;font-size:11px;color:var(--muted);padding:2px 10px}
+.res{padding:7px 10px;border-radius:8px;margin-bottom:6px;display:grid;gap:5px}
+.res b{display:block;height:8px;width:55%;border-radius:4px;background:var(--soft)}
+.res s{display:block;height:6px;width:85%;border-radius:3px;background:var(--line)}
+.res s.w2{width:62%}
+.res.first{background:var(--surface);outline:2px solid var(--cobalt)}
+.res.first b{background:var(--cobalt)}
+.a-radar{background:var(--surface)}
+.radar{width:150px;height:150px;border-radius:50%;position:relative;background:repeating-radial-gradient(circle,transparent 0 24px,rgba(65,73,242,.28) 24px 25px),#fff;overflow:hidden;box-shadow:0 0 0 1px rgba(65,73,242,.3)}
+.radar::before,.radar::after{content:"";position:absolute;background:rgba(65,73,242,.25)}
+.radar::before{left:50%;top:0;bottom:0;width:1px}.radar::after{top:50%;left:0;right:0;height:1px}
+.sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,rgba(65,73,242,.45),rgba(65,73,242,0) 70deg);animation:spin 4s linear infinite}
+.radar u{position:absolute;left:var(--x);top:var(--y);width:8px;height:8px;border-radius:50%;background:var(--cobalt);animation:blink 2s infinite}
+.radar u:nth-of-type(2){animation-delay:.7s}.radar u:nth-of-type(3){animation-delay:1.4s}
+.a-wheel{background:#fff;border-bottom:1px solid var(--line)}
+.wheel{width:150px;height:150px;border-radius:50%;position:relative;background:conic-gradient(#FFE500 0 30deg,#FFB400 30deg 60deg,#FF7A00 60deg 90deg,#F24A1D 90deg 120deg,#E0182D 120deg 150deg,#B5167A 150deg 180deg,#7A1FA2 180deg 210deg,#4A2EB0 210deg 240deg,#2347C8 240deg 270deg,#0E8FA6 270deg 300deg,#1BA34A 300deg 330deg,#9BCB2A 330deg 360deg);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.wheel::after{content:"";position:absolute;inset:34%;border-radius:50%;background:#fff}
+.wheel i{position:absolute;left:50%;top:-6px;bottom:-6px;width:2px;margin-left:-1px;background:var(--dark);transform:rotate(15deg);z-index:1}
+.lcard:hover .wheel{transform:rotate(150deg)}
+.a-gold{background:var(--dark);padding:22px}
+.a-gold .gr rect{fill:none;stroke:rgba(255,255,255,.28);stroke-width:1}
+.a-gold .gs{fill:none;stroke:var(--on-dark);stroke-width:3;stroke-linecap:round;stroke-dasharray:520;stroke-dashoffset:0;transition:stroke-dashoffset 1.4s ease}
+.lcard:hover .a-gold .gs{animation:gdraw 1.6s ease}
+@keyframes gdraw{from{stroke-dashoffset:520}to{stroke-dashoffset:0}}
+.a-bars{background:var(--cobalt);flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:20px 24px;color:#fff}
+.a-bars>b small{display:block;font:500 13px/1.3 "Golos Text",sans-serif;color:rgba(255,255,255,.85);margin-top:6px}
+@media (max-width:719px){.art{height:150px}.radar,.wheel{width:120px;height:120px}.bars{height:60px}}
+.a-bars>b{position:absolute;left:24px;top:18px;font:700 34px/1 "Playfair Display",Georgia,serif}
+.bars{display:flex;align-items:flex-end;gap:8px;height:96px;width:100%}
+.bars i{flex:1;height:var(--h);background:rgba(255,255,255,.35);border-radius:4px 4px 0 0;transition:height .6s cubic-bezier(.2,.8,.2,1)}
+.bars i:last-child{background:#fff}
+.lcard:not(:hover) .bars i{height:calc(var(--h) * .9)}
+@media (prefers-reduced-motion:reduce){.sweep,.radar u{animation:none}}
 </style>
 </head>
 <body>
 
 <header class="hero" id="top">
-  <div class="glow" id="glow"></div>
-  <div class="wrap">
+    <div class="wrap">
     <div class="top">
       <a class="logo" href="#top"><i></i>Дмитрий Загорук</a>
       <nav aria-label="Разделы">
@@ -444,7 +650,7 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
         <a href="#services">Услуги</a>
         <a href="#cases">Кейсы</a>
         <a href="#system">Схема</a>
-        <a href="#consulting">Консультации</a>
+        
         <a href="#owner">Бизнесы</a>
         <a href="#tech">Технологии</a>
         <a href="#path">Опыт</a>
@@ -470,7 +676,7 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
           <b>запуск без найма команды</b>
         </span></span>
       </div>
-      <p class="sub">Построил и продал школу на 700 учеников, держу логистическую компанию под Wildberries, руковожу маркетингом в двух компаниях. Деньги клиента в рекламу трачу как свои: с планом, отчётом и понятным сроком окупаемости.</p>
+      <p class="sub">Трачу деньги клиента на рекламу как свои: с планом, отчётом и сроком окупаемости.</p>
       <div class="cta-row">
         <a class="btn btn-signal mag" href="#contact">Обсудить задачу</a>
         <a class="btn btn-ghost mag" href="#cases">Смотреть кейсы</a>
@@ -478,10 +684,17 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
       <div class="proof">
         <div><b data-count="2" data-pre="×">×2</b><span>регистраций на вебинар за месяц</span></div>
         <div><b data-count="284" data-suf=" тыс.">284 тыс.</b><span>просмотров у ролика, который я продюсировал</span></div>
-        <div><b data-count="700" data-suf="+">700+</b><span>учеников в своей школе</span></div>
+        <div><b data-count="730" data-suf="">730</b><span>учеников в своей школе</span></div>
         <div><b data-count="2">2</b><span>своих бизнеса, один продан</span></div>
       </div>
     </div>
+    <aside class="board" aria-label="Чем занят сейчас">
+      <div class="b-head"><span>Сейчас</span><span class="b-live">в работе</span></div>
+      <div class="b-row"><i></i><b>Интурист</b><span>руковожу отделом CRM-маркетинга</span></div>
+      <div class="b-row"><i></i><b>ЮрФундамент</b><span>руковожу отделом маркетинга</span></div>
+      <div class="b-row"><i></i><b>Свой ИП</b><span>4 машины под Wildberries</span></div>
+      <div class="b-row"><i></i><b>Mindbox</b><span>диплом Школы CRM-маркетологов</span></div>
+    </aside>
     </div>
   </div>
 </header>
@@ -501,45 +714,44 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
     <div>
       <h2 class="rv d1">Привет,<br>я Дмитрий</h2>
       <p class="rv d2 big">Собираю маркетинг для малого и среднего бизнеса: сайты, ролики, воронки, ботов и CRM. Сам был собственником и остаюсь им.</p>
-      <p class="rv d2">Два года вёл свою онлайн-школу рисования: продукт, команда из шести преподавателей, весь маркетинг. Вырастил её до 700 учеников и продал. Сейчас держу логистическую компанию под Wildberries, руковожу маркетингом в ЮрФундаменте и CRM-направлением в Интуристе.</p>
-      <p class="rv d3">Сейчас учусь в Школе CRM-маркетологов Mindbox — прошёл отбор на бесплатное обучение. Диплом пишу на реальном кейсе: годовая CRM-стратегия для турагентов.</p>
-      <p class="rv d3 muted">Начинал с постов и монтажа роликов. Сейчас пишу код лендингов на HTML, собираю сценарии чат-ботов в Fasttrack и Mindbox, строю воронки и автоматизации на нейросетях. Поэтому запуск собираю целиком и сам, без цепочки подрядчиков, которые перекидывают ответственность друг на друга. А если нужен только кусок, сделаю только его.</p>
-      <div class="facts rv d4"><span>Школа CRM-маркетологов Mindbox, 2026</span><span>Пишу на HTML, CSS и JS</span><span>Собираю ботов в Telegram, VK и MAX</span><span>Сайты и SEO для СВЕЗА и Джет</span><span>Ролик на 284 тыс. просмотров</span><span>Статьи на Пикабу — до 23 тыс. просмотров</span><span>Основал и продал свою школу</span><span>Работаю удалённо</span></div>
+      <ol class="route rv d3" aria-label="Мой путь">
+        <li><span class="r-y">2023–2025</span><b>Своя школа рисования</b><small>730 учеников, продал</small></li>
+        <li><span class="r-y">2023–2025</span><b>Агентства и бренды</b><small>сайты, SEO, SMM, видео</small></li>
+        <li><span class="r-y">с 2025</span><b>Руковожу отделами</b><small>Интурист с 2025, ЮрФундамент с 2026</small></li>
+        <li><span class="r-y">с 2026</span><b>Свой ИП</b><small>логистика под Wildberries</small></li>
+      </ol>
+      <div class="facts rv d4"><span><a href="mindbox-diploma.jpg" target="_blank" rel="noopener">Диплом Школы CRM-маркетологов Mindbox, 2026</a></span><span>Пишу на HTML, CSS и JS</span><span>Боты в Telegram, VK и MAX</span><span>Работаю удалённо</span></div>
     </div>
   </div>
 </section>
 
 <section id="services">
   <div class="wrap">
-    <h2 class="rv">Делаю быстро то, на что агентству нужен месяц</h2>
-    <p class="lead rv d1">Разовые проекты: объём, срок и количество правок фиксирую до старта. Вы заранее знаете, что получите и к какому числу.</p>
+    <h2 class="rv">Делаю быстро то, на&nbsp;что агентству нужен&nbsp;месяц</h2>
+    <p class="lead rv d1">Разовые проекты: объём, срок и правки фиксирую до старта.</p>
 
     <div class="svc">
       <article class="card big rv">
         <div class="orb" aria-hidden="true"></div>
         <span class="kicker">Самое востребованное</span>
         <h3>Запуск под ключ</h3>
-        <p>Новое направление, акция или вебинар — без найма маркетолога, дизайнера и монтажёра. Один человек собирает всё, что нужно, чтобы пошли заявки.</p>
-        <ul>
-          <li>Лендинг со структурой под заявку</li>
-          <li>Пакет анимационных роликов под рекламу и соцсети</li>
-          <li>Форма, которая сразу падает в вашу CRM</li>
-          <li>Цепочка писем или бот от заявки до покупки</li>
-          <li>Аналитика: видно, какой канал сколько принёс</li>
-        </ul>
+        <p>Новое направление, акция или вебинар без найма команды.</p>
+        <ol class="chain" aria-label="Что входит">
+          <li>Лендинг</li><li>Ролики</li><li>Форма в CRM</li><li>Письма и бот</li><li>Отчёт по каналам</li>
+        </ol>
         <div class="stack"><span>Mindbox</span><span>Fasttrack</span><span>Telegram-боты</span><span>Битрикс24</span><span>Unisender</span><span>Тильда</span><span>HTML</span><span>Яндекс Директ</span><span>VK Реклама</span><span>Метрика</span></div>
       </article>
 
       <article class="card rv d1">
         <span class="kicker">Сайт</span>
-        <h3>Лендинг со структурой под заявку</h3>
-        <p>Структура, тексты, вёрстка на HTML или Тильде, адаптив и цели в Метрике. Хостинг на вашей стороне или у меня.</p>
+        <h3>Лендинг со&nbsp;структурой под&nbsp;заявку</h3>
+        <p>Структура, тексты, вёрстка на HTML или Тильде, цели в Метрике.</p>
       </article>
 
       <article class="card rv d2">
         <span class="kicker">Видео</span>
         <h3>Контент на месяц за один заход</h3>
-        <p>Анимационные ролики для Reels, Shorts, Клипов и рекламы в вашем фирменном стиле. Пакетом, в одном визуальном языке.</p>
+        <p>Ролики для Reels, Shorts, Клипов и рекламы пакетом, в одном стиле.</p>
       </article>
     </div>
   </div>
@@ -560,8 +772,8 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
       <div>
         <span class="kicker rv" style="color:var(--cobalt);font-weight:600;font-size:14px">Аудит маркетинга</span>
         <h2 class="rv d1">Покажу, где утекают ваши деньги</h2>
-        <p class="lead rv d2">Пример из живого проекта: трафик и лендинг отработали выше плана, а две трети зарегистрированных до эфира не дошли. Реклама тут ни при чём — не хватало цепочки писем между регистрацией и эфиром.</p>
-        <p class="lead rv d3" style="margin-top:14px">Разбираю рекламу, сайт, CRM и рассылки, нахожу такие места и отдаю план по приоритетам на 1–3 месяца.</p>
+        <p class="lead rv d2">Пример из живого проекта: трафик выше плана, а две трети зарегистрированных до эфира не дошли. Не хватало писем между регистрацией и эфиром.</p>
+        <p class="lead rv d3" style="margin-top:14px">Разбираю рекламу, сайт, CRM и рассылки и отдаю план на 1–3 месяца.</p>
       </div>
       <div class="rv d2">
         <div class="funnel" id="funnel">
@@ -602,16 +814,16 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
 
     <h3 class="w-h rv">Сайты и SEO</h3>
     <div class="links3">
-      <a class="lcard rv" href="https://sveza.ru" target="_blank" rel="noopener"><span class="dom">sveza.ru</span><b>СВЕЗА</b><span>Производитель фанеры. Сайт и SEO в агентстве Комплето</span></a>
-      <a class="lcard rv d1" href="https://jet.su" target="_blank" rel="noopener"><span class="dom">jet.su</span><b>Инфосистемы Джет</b><span>IT-интегратор. Сайт, SEO, конференции</span></a>
-      <a class="lcard rv d2" href="https://cirspb.ru" target="_blank" rel="noopener"><span class="dom">cirspb.ru</span><b>Связь и Радионавигация</b><span>Судовое оборудование. Сайт и SEO</span></a>
+      <a class="lcard has-art rv" href="https://sveza.ru" target="_blank" rel="noopener"><div class="art a-ply"><svg viewBox="0 0 320 190" aria-hidden="true"><g class="sh" style="--i:0"><polygon points="40,118 160,152 280,118 160,84" fill="#4149F2"/><polygon points="40,118 160,152 160,158 40,124" fill="#4149F2" opacity=".55"/><polygon points="160,152 280,118 280,124 160,158" fill="#4149F2" opacity=".35"/></g><g class="sh" style="--i:1"><polygon points="40,105 160,139 280,105 160,71" fill="#FFFFFF"/><polygon points="40,105 160,139 160,145 40,111" fill="#FFFFFF" opacity=".55"/><polygon points="160,139 280,105 280,111 160,145" fill="#FFFFFF" opacity=".35"/></g><g class="sh" style="--i:2"><polygon points="40,92 160,126 280,92 160,58" fill="#A9ADFF"/><polygon points="40,92 160,126 160,132 40,98" fill="#A9ADFF" opacity=".55"/><polygon points="160,126 280,92 280,98 160,132" fill="#A9ADFF" opacity=".35"/></g><g class="sh" style="--i:3"><polygon points="40,79 160,113 280,79 160,45" fill="#FFFFFF"/><polygon points="40,79 160,113 160,119 40,85" fill="#FFFFFF" opacity=".55"/><polygon points="160,113 280,79 280,85 160,119" fill="#FFFFFF" opacity=".35"/></g><g class="sh" style="--i:4"><polygon points="40,66 160,100 280,66 160,32" fill="#4149F2"/><polygon points="40,66 160,100 160,106 40,72" fill="#4149F2" opacity=".55"/><polygon points="160,100 280,66 280,72 160,106" fill="#4149F2" opacity=".35"/></g><g class="sh" style="--i:5"><polygon points="40,53 160,87 280,53 160,19" fill="#FFFFFF"/><polygon points="40,53 160,87 160,93 40,59" fill="#FFFFFF" opacity=".55"/><polygon points="160,87 280,53 280,59 160,93" fill="#FFFFFF" opacity=".35"/></g><g class="sh" style="--i:6"><polygon points="40,40 160,74 280,40 160,6" fill="#A9ADFF"/><polygon points="40,40 160,74 160,80 40,46" fill="#A9ADFF" opacity=".55"/><polygon points="160,74 280,40 280,46 160,80" fill="#A9ADFF" opacity=".35"/></g></svg></div><span class="dom">sveza.ru</span><b>СВЕЗА</b><span>Производитель фанеры. Сайт и SEO в агентстве Комплето</span></a>
+      <a class="lcard has-art rv d1" href="https://jet.su" target="_blank" rel="noopener"><div class="art a-web"><div class="brw"><div class="brw-bar"><i></i><i></i><i></i><span>поиск</span></div><div class="res first"><b></b><s></s><s class="w2"></s></div><div class="res"><b></b><s></s></div><div class="res"><b></b><s></s></div></div></div><span class="dom">jet.su</span><b>Инфосистемы Джет</b><span>IT-интегратор. Сайт, SEO, конференции</span></a>
+      <a class="lcard has-art rv d2" href="https://cirspb.ru" target="_blank" rel="noopener"><div class="art a-radar"><div class="radar"><i class="sweep"></i><u style="--x:62%;--y:30%"></u><u style="--x:28%;--y:58%"></u><u style="--x:70%;--y:70%"></u></div></div><span class="dom">cirspb.ru</span><b>Связь и Радионавигация</b><span>Судовое оборудование. Сайт и SEO</span></a>
     </div>
 
     <h3 class="w-h rv">Статьи</h3>
     <div class="links3">
-      <a class="lcard rv" href="https://pikabu.ru/story/rasskazyivayu_i_pokazyivayu_chto_takoe_komplementarnyie_tsveta_a_tsvetovoy_krug_ittena_11667000" target="_blank" rel="noopener"><span class="dom">Пикабу</span><b>Комплементарные цвета и круг Иттена</b><span>23 тыс. просмотров, трафик в школу рисования</span></a>
-      <a class="lcard rv d1" href="https://pikabu.ru/story/zolotoe_sechenie_zachem_nuzhno_kak_stroitsya_razbor_formulyi_s_primerami_11700738" target="_blank" rel="noopener"><span class="dom">Пикабу</span><b>Золотое сечение: разбор формулы</b><span>Рейтинг 104, 80 комментариев, 54 сохранения</span></a>
-      <a class="lcard rv d2" href="https://habr.com/ru/companies/jetinfosystems/articles/" target="_blank" rel="noopener"><span class="dom">Хабр</span><b>Блог Инфосистемы Джет</b><span>Вёл корпоративный блог в агентстве. Сейчас у блога 110+ тыс. подписчиков</span></a>
+      <a class="lcard has-art rv" href="https://pikabu.ru/story/rasskazyivayu_i_pokazyivayu_chto_takoe_komplementarnyie_tsveta_a_tsvetovoy_krug_ittena_11667000" target="_blank" rel="noopener"><div class="art a-wheel"><div class="wheel"><i></i></div></div><span class="dom">Пикабу</span><b>Комплементарные цвета и круг Иттена</b><span>23 тыс. просмотров, трафик в школу рисования</span></a>
+      <a class="lcard has-art rv d1" href="https://pikabu.ru/story/zolotoe_sechenie_zachem_nuzhno_kak_stroitsya_razbor_formulyi_s_primerami_11700738" target="_blank" rel="noopener"><div class="art a-gold"><svg viewBox="-4 -4 241 152" aria-hidden="true"><g class="gr"><rect x="0" y="0" width="144" height="144"/><rect x="144" y="0" width="89" height="89"/><rect x="178" y="89" width="55" height="55"/><rect x="144" y="110" width="34" height="34"/><rect x="144" y="89" width="21" height="21"/><rect x="165" y="89" width="13" height="13"/><rect x="170" y="102" width="8" height="8"/><rect x="165" y="105" width="5" height="5"/></g><path class="gs" d="M0,144 A144,144 0 0 1 144,0 A89,89 0 0 1 233,89 A55,55 0 0 1 178,144 A34,34 0 0 1 144,110 A21,21 0 0 1 165,89 A13,13 0 0 1 178,102 A8,8 0 0 1 170,110 A5,5 0 0 1 165,105"/></svg></div><span class="dom">Пикабу</span><b>Золотое сечение: разбор формулы</b><span>Рейтинг 104, 80 комментариев, 54 сохранения</span></a>
+      <a class="lcard has-art rv d2" href="https://habr.com/ru/companies/jetinfosystems/articles/" target="_blank" rel="noopener"><div class="art a-bars"><div class="bars"><i style="--h:22%"></i><i style="--h:34%"></i><i style="--h:41%"></i><i style="--h:55%"></i><i style="--h:63%"></i><i style="--h:78%"></i><i style="--h:100%"></i></div><b>110+ тыс.<small>подписчиков у блога сейчас</small></b></div><span class="dom">Хабр</span><b>Блог Инфосистемы Джет</b><span>Вёл корпоративный блог, пока работал в агентстве</span></a>
     </div>
   </div>
 </section>
@@ -622,36 +834,39 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
     <p class="lead rv d1">Два проекта, которые веду сейчас.</p>
 
     <div class="cases">
-      <article class="case rv">
-        <div>
-          <div class="who">Интурист · туроператор, B2B</div>
-          <h3>Перезапустил B2B-рассылки и бота для турагентов</h3>
-          <p>Агенты получали письма, но почти не реагировали. Перевёл рассылки на Mindbox, разбил базу по направлениям, запустил триггерные цепочки, реактивацию неактивных агентов и чат-бота в Telegram и MAX.</p>
-          <p>Теперь агент получает письмо по своему направлению в момент, когда продаёт тур, и переходит из него в кабинет.</p>
+      <article class="case2 rv">
+        <div class="who">ЮрФундамент · юридические услуги для стройки</div>
+        <h3>Отдел маркетинга и&nbsp;вебинарная воронка с&nbsp;нуля</h3>
+        <div class="bss">
+          <div class="b-col"><span class="b-l">Было</span><b>53</b><small>регистрации на эфир</small></div>
+          <div class="b-col mid"><span class="b-l">Сделал</span><ul><li>4 эфира в месяц, лендинг под каждый</li><li>РСЯ и посевы в Telegram и MAX</li><li>Битрикс24, UTM, отчёт по каналам</li><li>Команда из 6 человек с KPI</li></ul></div>
+          <div class="b-col end"><span class="b-l">Стало</span><b data-count="110">110</b><small>регистраций на эфир, вдвое больше</small><div class="mini"><span><b>+52%</b> трафика к плану</span><span><b>444 ₽</b> цена регистрации</span></div></div>
         </div>
-        <div class="nums">
-          <div class="num"><b>≈×2</b><span>входов в кабинет агента из писем, год к году</span></div>
-          <div class="num"><b>2+ раза</b><span>кликабельность писем выше плана</span></div>
-          <div class="num"><b>≈в 4 раза</b><span>меньше отписок на 1 000 писем</span></div>
-          <div class="num w"><b>TG + MAX</b><span>чат-бот для агентов в рабочем режиме</span></div>
+        <div class="tools"><span>Тильда</span><span>Битрикс24</span><span>Unisender</span><span>Яндекс Директ</span><span>МТС Линк</span><span>3 CJM</span><span>медиаплан</span></div>
+      </article>
+
+      <article class="case2 rv">
+        <div class="who">Интурист · туроператор, B2B</div>
+        <h3>B2B-рассылки и&nbsp;бот для&nbsp;турагентов</h3>
+        <div class="bss">
+          <div class="b-col"><span class="b-l">Было</span><b class="w">Одна рассылка</b><small>одни и те же письма всем агентам</small></div>
+          <div class="b-col mid"><span class="b-l">Сделал</span><ul><li>Сегменты по направлениям в Mindbox</li><li>Триггерные цепочки после заказа</li><li>Реактивация неактивных агентов</li><li>Чат-бот в Telegram и MAX</li></ul></div>
+          <div class="b-col end"><span class="b-l">Стало</span><b class="w">NDA</b><small>агент получает письмо по своему направлению, когда продаёт тур. Показатели закрыты</small></div>
         </div>
         <div class="tools"><span>Mindbox</span><span>Fasttrack</span><span>Яндекс Метрика</span><span>опрос агентов</span><span>CJM</span><span>A/B-тесты</span><span>стратегия 2027</span></div>
       </article>
-
-      <article class="case rv">
-        <div>
-          <div class="who">ЮрФундамент · юридические услуги, B2B-стройка</div>
-          <h3>Собрал отдел маркетинга и вебинарную воронку с нуля</h3>
-          <p>Юрфирме для застройщиков и проектировщиков нужен был поток заявок. Выстроил систему: 4 вебинара в месяц, лендинг под каждый, реклама в РСЯ, посевы в Telegram и MAX, CRM в Битрикс24.</p>
-          <p>Нанял команду из 6 человек и дал каждому KPI. По каждой площадке решаю «масштабировать или не закупать» по цене перехода и регистрации.</p>
+    </div>
+    <h3 class="w-h rv" style="margin-top:44px">Консультация</h3>
+    <p class="lead rv d1">Разовый проект: разобрал задачу и отдал решение.</p>
+    <div class="cons cons-one">
+      <article class="con rv">
+        <div class="who">Simplexity · систематизация бизнеса</div>
+        <h3>Посевы для собственников проектных компаний</h3>
+        <p>Нашёл Telegram-каналы, где сидят владельцы проектных бюро, отсеял накрутки и рабочие чаты, посчитал бюджет.</p>
+        <div class="cf">
+          <div><b>40</b><span>каналов проверил</span></div>
+          <div><b>ЛПР</b><span>только собственники, не рядовые проектировщики</span></div>
         </div>
-        <div class="nums">
-          <div class="num"><b data-count="2" data-pre="×">×2</b><span>регистраций на эфир: 53 → 110</span></div>
-          <div class="num"><b data-count="52" data-pre="+" data-suf="%">+52%</b><span>трафика на лендинг к плану</span></div>
-          <div class="num"><b data-count="444" data-suf=" ₽">444 ₽</b><span>цена регистрации</span></div>
-          <div class="num"><b data-count="6">6</b><span>человек в команде</span></div>
-        </div>
-        <div class="tools"><span>Тильда</span><span>Битрикс24</span><span>Unisender</span><span>Яндекс Директ</span><span>МТС Линк</span><span>3 CJM</span><span>медиаплан</span></div>
       </article>
     </div>
   </div>
@@ -660,17 +875,17 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
 <section id="system" style="padding-top:0">
   <div class="wrap">
     <span class="kicker rv" style="color:var(--cobalt);font-weight:600;font-size:14px">Схема в движении</span>
-    <h2 class="rv d1">Как устроена воронка, которую я собрал</h2>
-    <p class="lead rv d2">Пройдите путь одной заявки: от рекламы до консультации юриста. Через систему идут три потока: люди, данные и деньги.</p>
+    <h2 class="rv d1">Как устроена воронка, которую я&nbsp;собрал</h2>
+    <p class="lead rv d2">Путь одной заявки от рекламы до консультации юриста: люди, данные и деньги.</p>
 
     <div class="tour focus rv d2" id="tour" role="region" aria-label="Интерактивная схема вебинарной воронки">
       <div class="tour-stage">
         <div class="tour-top">
           <div class="t">Вебинарная воронка · ЮрФундамент</div>
           <div class="tour-legend" id="tLeg">
-            <span data-f="people"><i style="background:#2FB37A"></i><b>Люди</b> переходы и регистрации</span>
-            <span data-f="data"><i style="background:#4C8DF6"></i><b>Данные</b> UTM, сделки, сегменты</span>
-            <span data-f="money"><i style="background:#F08A3E"></i><b>Деньги</b> заявки и договоры</span>
+            <span data-f="people"><i style="background:#4149F2"></i><b>Люди</b> переходы и регистрации</span>
+            <span data-f="data"><i style="background:#111111"></i><b>Данные</b> UTM, сделки, сегменты</span>
+            <span data-f="money"><i style="background:#F0532D"></i><b>Деньги</b> заявки и договоры</span>
           </div>
         </div>
         <svg id="tSvg" viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
@@ -694,72 +909,27 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
   </div>
 </section>
 
-<section id="consulting" style="padding-top:0">
-  <div class="wrap">
-    <h2 class="rv">Консультации</h2>
-    <p class="lead rv d1">Разовые проекты: прихожу, разбираю, отдаю решение и план. Цифры о клиентах взяты из их открытых источников.</p>
-    <div class="cons">
-      <article class="con rv">
-        <div class="who">ЮрФундамент · юристы для стройки</div>
-        <h3>Маркетинг юрфирмы с нуля</h3>
-        <p>Консультировал собственника, как превратить экспертизу в поток заявок: какие сегменты брать, какие форматы запускать и как считать каждый канал.</p>
-        <ul>
-          <li>3 CJM: проектировщики, изыскатели, подрядчики 44-ФЗ</li>
-          <li>Стратегия вебинаров и закрытых сессий для ЛПР</li>
-          <li>Аудит соцсетей и воронки в Битрикс24</li>
-        </ul>
-        <div class="cf">
-          <div><b>100+</b><span>выигранных дел у клиента</span></div>
-          <div><b>4,8 млрд ₽</b><span>сумма выигранных дел</span></div>
-          <div><b>9 из 10</b><span>клиентов остаются после первого дела</span></div>
-          <div><b>×2</b><span>регистраций на эфир после запуска</span></div>
-        </div>
-        <div class="src">Источник: <a href="https://urreshenie.ru" target="_blank" rel="noopener">urreshenie.ru</a></div>
-      </article>
-
-      <article class="con rv d1">
-        <div class="who">Simplexity · систематизация бизнеса</div>
-        <h3>Посевы для собственников проектных компаний</h3>
-        <p>Помог найти, где в Telegram сидят владельцы проектных бюро. Не рядовые проектировщики, а люди, которые принимают решения.</p>
-        <ul>
-          <li>Критерии отбора каналов под ЛПР</li>
-          <li>Проверка ER и накруток, отсев рабочих чатов</li>
-          <li>Список на согласование и прогноз стоимости</li>
-        </ul>
-        <div class="cf">
-          <div><b>40</b><span>каналов проверил в каталоге</span></div>
-          <div><b>70+</b><span>проектных компаний работают по методике клиента</span></div>
-          <div><b>×10</b><span>окупаемость систематизации за 24 мес. у клиента</span></div>
-          <div><b>4 ч</b><span>в неделю на операционку у собственников клиента</span></div>
-        </div>
-        <div class="src">Источник: <a href="https://simplexity.pro" target="_blank" rel="noopener">simplexity.pro</a></div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
 <section id="owner" class="owner">
   <div class="wrap">
     <h2 class="rv">Я по ту же сторону стола, что и вы</h2>
-    <p class="lead rv d1">Нанимал людей, закрывал месяц в ноль и в плюс, подписывал лизинг. Когда предлагаю вам потратить деньги, я знаю, каково их тратить.</p>
+    <p class="lead rv d1">Нанимал людей, подписывал лизинг, закрывал месяцы в ноль и в плюс.</p>
     <div class="owner-grid">
       <div class="biz rv">
         <span class="tagl">Основал и продал</span>
         <h3>Онлайн-школа рисования</h3>
-        <p>Два года гендиректором: продукт, проекты, весь маркетинг, зарплаты. Ученики шли из соцсетей, вебинаров, рекламы, совместных уроков в галереях и по сарафану.</p>
-        <b class="big" data-count="700" data-suf="+">700+</b><small>учеников, 6 преподавателей</small>
+        <p>Два года гендиректором: продукт, маркетинг, команда, финансы.</p>
+        <b class="big" data-count="730" data-suf="">730</b><small>учеников, 6 преподавателей</small>
       </div>
       <div class="biz rv d1">
         <span class="tagl">Работает с июля 2026</span>
         <h3>Логистическая компания</h3>
-        <p>Запустил под контракт с Wildberries. Собрал команду водителей и бухгалтера, взял технику в лизинг, веду операционку и финансы.</p>
-        <b class="big">WB</b><small>контракт, своя команда и техника</small>
+        <p>Контракт с Wildberries, техника в лизинге, операционка и финансы на мне.</p>
+        <b class="big">4</b><small>машины, 6 водителей, ~30 рейсов в неделю, оборот от 500 тыс. ₽ в месяц</small>
       </div>
       <div class="biz rv d2">
         <span class="tagl">Сейчас</span>
         <h3>Руководитель маркетинга</h3>
-        <p>Отдел маркетинга в ЮрФундаменте и CRM-направление по турагентам в Интуристе. Стратегия, команда, бюджет, отчёт перед собственником.</p>
+        <p>CRM-отдел в Интуристе и маркетинг в ЮрФундаменте: стратегия, команда, бюджет.</p>
         <b class="big" data-count="2">2</b><small>компании одновременно</small>
       </div>
     </div>
@@ -768,66 +938,62 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
 
 <section id="path">
   <div class="wrap">
-    <h2 class="rv">Путь: от постов до стратегии</h2>
-    <p class="lead rv d1">Прошёл маркетинг руками на каждом уровне: тексты, видео, сайты, реклама, CRM, команда.</p>
-    <div class="tl" id="tl">
-      <div class="prog" id="prog"></div>
-      <div class="tl-row rv"><div class="tl-when">2026 — сейчас</div><div><h3>Школа CRM-маркетологов Mindbox <em>обучение</em></h3><p>Прошёл конкурсный отбор на бесплатное обучение CRM-маркетингу. Изучаю сегментацию клиентской базы, аналитику рассылок на сырых данных, автоматические коммуникации и CRM-механики под бизнес-модель.</p><p>Итоговый проект — годовая CRM-стратегия на реальном кейсе: CJM, сегментация, система KPI и план экспериментов.</p></div></div>
-      <div class="tl-row rv"><div class="tl-when">2026 — сейчас</div><div><h3>ЮрФундамент <em>руководитель отдела маркетинга</em></h3><p>Юридическая компания для строительного бизнеса и проектировщиков. Выстроил маркетинг с нуля: стратегия, медиаплан, три CJM по сегментам и система продвижения экспертных мероприятий.</p><p>Запустил четыре вебинара в месяц с отдельными лендингами, продвижение через РСЯ, Telegram и MAX. Настроил UTM-разметку, отчётность по каналам и KPI команды из шести специалистов.</p><ul class="tl-res"><li>Регистрации на вебинар: 53 → 110, рост на 108%</li><li>4 вебинара в месяц на потоке</li><li>Команда из 6 специалистов</li><li>Отчёт по стоимости трафика по каждому каналу</li></ul><div class="tl-kpi"><span class="k-l">Метрики</span><span>CPL регистрации</span><span>Цена перехода</span><span>Доходимость до эфира</span><span>Квалифицированные лиды</span></div></div></div>
-      <div class="tl-row rv"><div class="tl-when">2025 — сейчас</div><div><h3>Интурист <em>CRM-маркетолог, маркетинговые коммуникации</em></h3><p>Развиваю B2B CRM-маркетинг для турагентов на Mindbox: сегментация базы, CJM, автоматические цепочки после заказа, реактивация неактивных агентов, гипотезы роста продаж.</p><p>Вместе с Fasttrack собрал чат-бота в Telegram и MAX: онбординг, анкета, шаблоны анонсов вебинаров и офлайн-мероприятий. Координирую команду из двух человек, готовлю ежемесячные отчёты и стратегию канала на 2027 год.</p><ul class="tl-res"><li>Один из отчётных периодов: 188 609 писем</li><li>Доставляемость 99,06%</li><li>Open Rate 22,95%</li><li>CTR 1,23%</li></ul><div class="tl-kpi"><span class="k-l">Метрики</span><span>Выручка из CRM</span><span>Конверсия клика в заказ</span><span>Средний чек</span><span>Выручка на 1 000 писем</span><span>Доля реактивированных агентов</span></div></div></div>
-      <div class="tl-row rv"><div class="tl-when">2024 — 2025</div><div><h3>Агат <em>маркетолог, руководитель SMM-отдела</em></h3><p>Мебельная компания. Руководил SMM-отделом: план контента, задачи дизайнерам и монтажёрам, рекламные кампании, еженедельная аналитика.</p><p>Организовывал офлайн-конференции: программа, координация спикеров, приглашение участников и сопровождение в день мероприятия.</p><div class="tl-kpi"><span class="k-l">Метрики</span><span>Рекламный бюджет</span><span>Стоимость обращения</span><span>Заявки</span><span>Конверсия в продажу</span><span>CAC</span></div></div></div>
-      <div class="tl-row rv"><div class="tl-when">2023 — 2024</div><div><h3>Комплето <em>контент-маркетолог в агентстве</em></h3><p>Вёл B2B-проекты для <a href="https://sveza.ru" target="_blank" rel="noopener">СВЕЗА</a>, <a href="https://jet.su" target="_blank" rel="noopener">«Инфосистемы Джет»</a> и <a href="https://cirspb.ru" target="_blank" rel="noopener">«Связь и Радионавигация»</a>. Разрабатывал структуру сайтов, семантические ядра и SEO-контент. Для СВЕЗА продюсировал обучающие ролики на YouTube, для «Инфосистемы Джет» вёл корпоративный блог на Хабре и участвовал в организации конференций.</p><p>Закупал посевы в Telegram через telega.in и продвигал клиентов на Авито: аудит, анализ конкурентов, объявления, бюджет и запуск кампаний.</p><div class="tl-kpi"><span class="k-l">Метрики</span><span>Органический трафик</span><span>Позиции в поиске</span><span>Цена перехода</span><span>CPL</span><span>Конверсия посадочной</span></div></div></div>
-      <div class="tl-row rv"><div class="tl-when">2023 — 2024</div><div><h3>Русский стиль <em>контент-менеджер</em></h3><p>Сеть мебели и товаров для дома. Разработал стратегию продвижения на основе SWOT, 7P, анализа ЦА и AARRR. Делал контент, сценарии видео и ТЗ для дизайнеров, операторов и актёров.</p><p>Поставил сайт на хостинг, занимался SEO и A/B-тестами маркетинговых материалов.</p><div class="tl-kpi"><span class="k-l">Метрики</span><span>Органический трафик</span><span>CTR</span><span>Конверсия сайта</span><span>Охват</span></div></div></div>
-      <div class="tl-row rv"><div class="tl-when">2023</div><div><h3>Сан Суши <em>SMM-специалист</em></h3><p>Сеть ресторанов роллов. Контент и видео, организация съёмок, свой подкаст. Воронка и рассылки в чат-боте Senler, SEO сайта, еженедельные отчёты.</p><div class="tl-kpi"><span class="k-l">Метрики</span><span>Подписчики бота</span><span>CTR рассылок</span><span>Заказы из коммуникаций</span><span>Средний чек</span></div></div></div>
-      <div class="tl-row rv"><div class="tl-when">2023</div><div><h3>Штрих <em>SEO-специалист</em></h3><p>Продвигал сайт школы в поиске: структура и контент под органическую выдачу.</p><div class="tl-kpi"><span class="k-l">Метрики</span><span>Запросы в топ-10</span><span>Органический трафик</span><span>Обращения из поиска</span></div></div></div>
-      <div class="tl-row rv"><div class="tl-when">2022 — 2024</div><div><h3>Рисуем вместе <em>основатель и генеральный директор</em></h3><p>Создал и развил онлайн-школу рисования. Отвечал за продукт, маркетинг, продажи, финансы и команду из шести преподавателей.</p><p>Привлекал учеников через соцсети, вебинары, рекламу, Авито, партнёрские занятия в галереях и SEO-статьи. Запустил Telegram-бота для связи с учениками. На Пикабу статья о круге Иттена набрала 23 тыс. просмотров, о золотом сечении — 80 комментариев.</p><ul class="tl-res"><li>700+ учеников</li><li>Команда из 6 преподавателей</li><li>Несколько каналов привлечения</li><li>Создал и продал свой бизнес</li></ul></div></div>
-      <div class="tl-row rv"><div class="tl-when">До 2022</div><div><h3>Дебассус <em>маркетолог</em></h3><p>Сеть ресторанов в Липецке. Акции и спецпредложения, соцсети, мероприятия и промо в заведениях, работа с локальными блогерами и отзывами гостей.</p><div class="tl-kpi"><span class="k-l">Метрики</span><span>Охват</span><span>Стоимость привлечения гостя</span><span>Посещаемость мероприятий</span><span>Средний чек</span></div></div></div>
+    <h2 class="rv">Опыт на одной шкале</h2>
+    <p class="lead rv d1">С 2023 года веду несколько проектов параллельно: свой бизнес, отделы в компаниях и агентские проекты.</p>
+    <div class="gantt rv" role="img" aria-label="Шкала опыта с 2023 по 2026 год">
+      <div class="g-axis" aria-hidden="true"><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+      <div class="g-row own"><div class="g-name"><b>Свой ИП, логистика</b><em>с июля 2026</em></div><div class="g-track"><i class="open" style="--s:42;--e:48"></i></div></div>
+      <div class="g-row now"><div class="g-name"><b>ЮрФундамент</b><em>с июня 2026</em></div><div class="g-track"><i class="open" style="--s:41;--e:48"></i></div></div>
+      <div class="g-row now"><div class="g-name"><b>Интурист</b><em>с сентября 2025</em></div><div class="g-track"><i class="open" style="--s:32;--e:48"></i></div></div>
+      <div class="g-row"><div class="g-name"><b>Школа Mindbox</b><em>диплом, декабрь 2026</em></div><div class="g-track"><u class="mark" style="--m:47" title="Диплом Mindbox, декабрь 2026"></u></div></div>
+      <div class="g-row"><div class="g-name"><b>Rubikon</b><em>янв — июн 2025</em></div><div class="g-track"><i style="--s:24;--e:30"></i></div></div>
+      <div class="g-row"><div class="g-name"><b>Агат</b><em>окт 2024 — янв 2025</em></div><div class="g-track"><i style="--s:21;--e:25"></i></div></div>
+      <div class="g-row"><div class="g-name"><b>Комплето</b><em>фев 2023 — дек 2024</em></div><div class="g-track"><i style="--s:1;--e:24"></i></div></div>
+      <div class="g-row"><div class="g-name"><b>Русский стиль</b><em>янв 2023 — авг 2025</em></div><div class="g-track"><i style="--s:0;--e:32"></i></div></div>
+      <div class="g-row own"><div class="g-name"><b>Своя школа рисования</b><em>мар 2023 — июн 2025, продал</em></div><div class="g-track"><i style="--s:2;--e:30"></i></div></div>
+      <div class="g-row"><div class="g-name"><b>Сан Суши</b><em>фев — июл 2023</em></div><div class="g-track"><i style="--s:1;--e:7"></i></div></div>
+      <div class="g-row"><div class="g-name"><b>Штрих</b><em>апр 2023, разовый проект</em></div><div class="g-track"><i style="--s:3;--e:4"></i></div></div>
     </div>
+    <div class="g-legend rv"><span class="own">свой бизнес</span><span class="now">руковожу сейчас</span><span class="past">работа и проекты</span><span class="mk">диплом Mindbox</span></div>
+    <a class="diploma rv" href="mindbox-diploma.jpg" target="_blank" rel="noopener"><img src="mindbox-diploma.jpg" alt="Диплом Школы CRM-маркетологов Mindbox, 2 поток, 2026" loading="lazy"><span><b>Школа CRM-маркетологов Mindbox</b><br>диплом, 2 поток, декабрь 2026. Открыть</span></a>
+    <div class="tl tl-collapsed" id="tl">
+      <div class="prog" id="prog"></div>
+      <div class="tl-row rv"><div class="tl-when">2026</div><div><h3>Школа CRM-маркетологов Mindbox <em>диплом, 2 поток</em></h3><p>Прошёл конкурсный отбор на бесплатное обучение CRM-маркетингу и окончил школу в декабре 2026. Изучал сегментацию клиентской базы, аналитику рассылок на сырых данных, автоматические коммуникации и CRM-механики под бизнес-модель.</p><p>Дипломный проект — годовая CRM-стратегия на реальном кейсе: CJM, сегментация, система KPI и план экспериментов.</p></div></div>
+      <div class="tl-row rv"><div class="tl-when">2026 — сейчас</div><div><h3>ЮрФундамент <em>руководитель отдела маркетинга</em></h3><p>Юридическая компания для строительного бизнеса и проектировщиков. Выстроил маркетинг с нуля: стратегия, медиаплан, три CJM по сегментам и система продвижения экспертных мероприятий.</p><p>Запустил четыре вебинара в месяц с отдельными лендингами, продвижение через РСЯ, Telegram и MAX. Настроил UTM-разметку, отчётность по каналам и KPI команды из шести специалистов.</p><ul class="tl-res"><li>Регистрации на вебинар: 53 → 110, рост на 108%</li><li>4 вебинара в месяц на потоке</li><li>Команда из 6 специалистов</li><li>Отчёт по стоимости трафика по каждому каналу</li></ul></div></div>
+      <div class="tl-row rv"><div class="tl-when">2025 — сейчас</div><div><h3>Интурист <em>руководитель отдела CRM-маркетинга и маркетинговых коммуникаций</em></h3><p>Развиваю B2B CRM-маркетинг для турагентов на Mindbox: сегментация базы, CJM, автоматические цепочки после заказа, реактивация неактивных агентов, гипотезы роста продаж.</p><p>Вместе с Fasttrack собрал чат-бота в Telegram и MAX: онбординг, анкета, шаблоны анонсов вебинаров и офлайн-мероприятий. Руковожу командой отдела, готовлю ежемесячные отчёты и стратегию канала на 2027 год.</p><ul class="tl-res"><li>Показатели под NDA</li></ul></div></div>
+      <div class="tl-row tl-extra rv"><div class="tl-when">2025</div><div><h3>Digital Agency Rubikon <em>контент-маркетолог, проект</em></h3><p>Сайт на Tilda: SEO, подбор ключевых слов, мониторинг позиций и аналитика. Блог, email-рассылки с сегментацией, работа с блогерами, чат-бот с лид-магнитом.</p><ul class="tl-res"><li>Посещаемость сайта +35–45%</li><li>3–5 запросов на первую страницу за 3 месяца</li><li>Блог дал 10–15% дополнительного трафика</li><li>Бот: 30 лидов из органики за месяц</li></ul></div></div>
+      <div class="tl-row tl-extra rv"><div class="tl-when">2024 — 2025</div><div><h3>Агат <em>маркетолог, руководитель SMM-отдела</em></h3><p>Мебельная компания. Руководил SMM-отделом: план контента, задачи дизайнерам и монтажёрам, рекламные кампании, еженедельная аналитика.</p><p>Организовывал офлайн-конференции: программа, координация спикеров, приглашение участников и сопровождение в день мероприятия.</p></div></div>
+      <div class="tl-row rv"><div class="tl-when">2023 — 2024</div><div><h3>Комплето <em>интернет-маркетолог в агентстве</em></h3><p>Вёл B2B-проекты для <a href="https://sveza.ru" target="_blank" rel="noopener">СВЕЗА</a>, <a href="https://jet.su" target="_blank" rel="noopener">«Инфосистемы Джет»</a> и <a href="https://cirspb.ru" target="_blank" rel="noopener">«Связь и Радионавигация»</a>. Разрабатывал структуру сайтов, семантические ядра и SEO-контент. Для СВЕЗА продюсировал обучающие ролики на YouTube, для «Инфосистемы Джет» вёл корпоративный блог на Хабре и участвовал в организации конференций.</p><p>Закупал посевы в Telegram через telega.in и продвигал клиентов на Авито: аудит, анализ конкурентов, объявления, бюджет и запуск кампаний.</p></div></div>
+      <div class="tl-row tl-extra rv"><div class="tl-when">2023 — 2025</div><div><h3>Русский стиль <em>интернет-маркетолог</em></h3><p>Сеть мебели и товаров для дома. Разработал стратегию продвижения на основе SWOT, 7P, анализа ЦА и AARRR. Делал контент, сценарии видео и ТЗ для дизайнеров, операторов и актёров.</p><p>Поставил сайт на хостинг, занимался SEO и A/B-тестами маркетинговых материалов.</p></div></div>
+      <div class="tl-row tl-extra rv"><div class="tl-when">2023</div><div><h3>Сан Суши <em>SMM-специалист</em></h3><p>Сеть ресторанов роллов. Контент и видео, организация съёмок, свой подкаст. Воронка и рассылки в чат-боте Senler, SEO сайта, еженедельные отчёты.</p></div></div>
+      <div class="tl-row tl-extra rv"><div class="tl-when">2023</div><div><h3>Штрих <em>SEO-специалист</em></h3><p>Продвигал сайт школы в поиске: структура и контент под органическую выдачу.</p></div></div>
+      <div class="tl-row rv"><div class="tl-when">2023 — 2025</div><div><h3>Рисуем вместе <em>основатель и генеральный директор</em></h3><p>Создал и развил онлайн-школу рисования. Отвечал за продукт, маркетинг, продажи, финансы и команду из шести преподавателей.</p><p>Привлекал учеников через соцсети, вебинары, рекламу, Авито, партнёрские занятия в галереях и SEO-статьи. Запустил Telegram-бота для связи с учениками. На Пикабу статья о круге Иттена набрала 23 тыс. просмотров, о золотом сечении — 80 комментариев.</p><ul class="tl-res"><li>730 учеников</li><li>Команда из 6 преподавателей</li><li>Несколько каналов привлечения</li><li>Создал и продал свой бизнес</li></ul></div></div>
+      <div class="tl-row tl-extra rv"><div class="tl-when">До 2022</div><div><h3>Дебассус <em>маркетолог</em></h3><p>Сеть ресторанов в Липецке. Акции и спецпредложения, соцсети, мероприятия и промо в заведениях, работа с локальными блогерами и отзывами гостей.</p></div></div>
+    </div>
+    <button class="tl-toggle" type="button" onclick="var t=document.getElementById('tl');t.classList.toggle('tl-collapsed');this.textContent=t.classList.contains('tl-collapsed')?'Подробнее о каждом месте':'Свернуть'">Подробнее о каждом месте</button>
   </div>
 </section>
 
 
 <section id="tech" class="tech">
   <div class="wrap">
-    <h2 class="rv">Под капотом — код, боты и воронки</h2>
-    <p class="lead rv d1">Сам пишу и настраиваю то, на чём держатся заявки: сайты, ботов, цепочки писем и отчёты.</p>
-    <div class="tech-grid">
-      <div class="code rv" aria-label="Пример кода">
-        <div class="code-bar"><i></i><i></i><i></i><span>landing.html</span></div>
-        <pre id="typed" aria-hidden="true"></pre>
-      </div>
-      <div class="tech-list">
-        <div class="tech-item rv"><h3>Сайты на HTML, CSS и JavaScript</h3><p>Верстаю лендинги вручную и держу на своём сервере. В Тильде пишу кастомные блоки: попапы на выходе со страницы, мобильные скрипты, формы. Настраиваю домен и почту: DNS, SPF, DKIM, DMARC — чтобы письма не падали в спам.</p></div>
-        <div class="tech-item rv d1"><h3>Чат-боты в Telegram, VK и MAX</h3><p>Проектирую сценарии в Fasttrack и Mindbox: онбординг, анкету по шагам, реактивацию, напоминания о вебинарах. Связываю бота с CRM через поля и теги, ставлю защиту от дублей. Собрал розыгрыш билетов в VK-боте на две волны.</p></div>
-        <div class="tech-item rv d2"><h3>Воронки и триггерные цепочки</h3><p>Вебинарная воронка: регистрация, напоминания, ссылка, запись, опрос. Письма после заказа, реактивация на 30, 60 и 90 дней, брошенная корзина. Каждое письмо запускается действием клиента: заказом, входом в кабинет, брошенной корзиной.</p></div>
-        <div class="tech-item rv d3"><h3>Автоматизация на нейросетях</h3><p>Связки n8n и Claude: гипотезы для A/B-тестов по расписанию, черновики писем со вторым агентом-критиком, отчёты на Python с графиками и PDF.</p></div>
-      </div>
-    </div>
-
+    <h2 class="rv">Под капотом</h2>
+    <p class="lead rv d1">Сам собираю и настраиваю каждый узел, через который проходит заявка.</p>
     <div class="pipe rv" id="pipe">
-      <div class="pipe-head"><h3>Как заявка проходит воронку</h3><span class="live">в реальном времени</span></div>
+      <div class="pipe-head"><h3>Как заявка проходит воронку</h3><span class="live">пример</span></div>
       <div class="pipe-track">
-        <div class="pnode" data-i="0"><i>01</i><b>Реклама</b><small>РСЯ, посевы</small></div>
-        <div class="pnode" data-i="1"><i>02</i><b>Лендинг</b><small>форма + UTM</small></div>
-        <div class="pnode" data-i="2"><i>03</i><b>CRM</b><small>Битрикс24, Mindbox</small></div>
-        <div class="pnode" data-i="3"><i>04</i><b>Письма и бот</b><small>напоминания</small></div>
-        <div class="pnode" data-i="4"><i>05</i><b>Продажа</b><small>отчёт по каналу</small></div>
+        <div class="pnode" data-i="0"><i>01</i><b>Реклама</b><small>Яндекс Директ<br>VK Реклама<br>посевы в Telegram</small></div>
+        <div class="pnode" data-i="1"><i>02</i><b>Лендинг</b><small>HTML, CSS, JS<br>Тильда<br>форма и UTM</small></div>
+        <div class="pnode" data-i="2"><i>03</i><b>CRM</b><small>Битрикс24<br>Mindbox<br>сегменты и поля</small></div>
+        <div class="pnode" data-i="3"><i>04</i><b>Письма и бот</b><small>Unisender, Fasttrack<br>Telegram, VK, MAX<br>SPF, DKIM, DMARC</small></div>
+        <div class="pnode" data-i="4"><i>05</i><b>Отчёт</b><small>Яндекс Метрика<br>Python и графики<br>n8n и Claude</small></div>
         <span class="pdot" id="pdot" aria-hidden="true"></span>
       </div>
       <div class="pipe-log" id="plog" aria-hidden="true"></div>
     </div>
+    <p class="tech-note rv">Рутину отдаю нейросетям: n8n и Claude готовят черновики писем, гипотезы для A/B-тестов и отчёты с графиками.</p>
   </div>
 </section>
-
-<section id="stack">
-  <div class="wrap">
-    <h2 class="rv">Что умею</h2>
-    <div class="stack-groups"><div class="sg rv"><h3>Стратегия</h3><div class="stack-grid"><span>Маркетинговая стратегия</span><span>Медиаплан</span><span>Воронки продаж</span><span>CJM</span><span>Портрет ЦА</span><span>7P и SWOT</span><span>AARRR</span><span>Найм и KPI команды</span></div></div><div class="sg rv"><h3>Реклама и трафик</h3><div class="stack-grid"><span>Яндекс Директ</span><span>VK Реклама</span><span>Посевы в Telegram и MAX</span><span>telega.in</span><span>Авито</span><span>SEO</span><span>Блогеры</span></div></div><div class="sg rv"><h3>CRM и автоматизация</h3><div class="stack-grid"><span>Mindbox</span><span>Fasttrack</span><span>Битрикс24</span><span>Unisender</span><span>Senler</span><span>Боты в Telegram, VK, MAX</span><span>Триггерные цепочки</span><span>Вебинарные воронки</span><span>A/B-тесты</span><span>n8n + AI</span></div></div><div class="sg rv"><h3>Сайты и контент</h3><div class="stack-grid"><span>Тильда</span><span>HTML/CSS/JS</span><span>DNS, SPF, DKIM</span><span>Figma</span><span>Монтаж и анимация</span><span>Тексты по Главреду</span><span>Вебинары</span><span>Офлайн-конференции</span><span>Подкасты</span></div></div><div class="sg rv"><h3>Аналитика</h3><div class="stack-grid"><span>Яндекс Метрика</span><span>Google Analytics</span><span>UTM-разметка</span><span>Wordstat</span><span>Keys.so</span><span>МТС Линк</span><span>Python-отчёты</span></div></div></div>
-  </div>
-</section>
-
-
-
 
 <!-- ОТЗЫВЫ: вставь реальные цитаты и убери атрибут hidden у секции ниже
 <section id="reviews">
@@ -996,7 +1162,7 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
     } else {
       var res=R[pick()], msg=encodeURIComponent('Здравствуйте! Прошёл квиз на сайте, подходит «'+res.h+'». Хочу обсудить.');
       box.innerHTML=head+'<div class="q-step q-res"><span class="tag">'+res.tag+'</span><h3>'+res.h+'</h3><p>'+res.p+'</p><ul>'+res.l.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul><div class="when">'+W[ans[2]]+'</div><div class="cta-row"><a class="btn btn-signal" href="https://t.me/dmitry_zagoruk?text='+msg+'">Обсудить в Telegram</a><button class="btn btn-ghost" data-restart style="font:inherit;font-weight:600;cursor:pointer;background:none">Пройти заново</button></div></div>';
-      if(!reduce){var c=document.createElement('div');c.className='confetti';var cols=['#5BE3A6','#FFFFFF','#2FB57A','#B8F5DA'];for(var k=0;k<34;k++){var e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.background=cols[k%4];e.style.animationDelay=(Math.random()*.4)+'s';c.appendChild(e);}box.appendChild(c);setTimeout(function(){c.remove();},2200);}
+      if(!reduce){var c=document.createElement('div');c.className='confetti';var cols=['#4149F2','#FFFFFF','#A9ADFF','#F0532D'];for(var k=0;k<34;k++){var e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.background=cols[k%4];e.style.animationDelay=(Math.random()*.4)+'s';c.appendChild(e);}box.appendChild(c);setTimeout(function(){c.remove();},2200);}
     }
     requestAnimationFrame(function(){var bar=box.querySelector('.q-bar i');if(bar)bar.style.width=pct+'%';});
   }
@@ -1120,7 +1286,7 @@ footer{padding:28px 0;font-size:14px;color:var(--muted)}
 (function(){
   var tour=document.getElementById('tour'); if(!tour) return;
   var svg=document.getElementById('tSvg'), NS='http://www.w3.org/2000/svg';
-  var C={people:'#2FB37A',data:'#4C8DF6',money:'#F08A3E'};
+  var C={people:'#4149F2',data:'#111111',money:'#F0532D'};
   var S=46, OX=0, OY=0;
   function P(x,y,z){return [(x-y)*0.866*S, (x+y)*0.5*S - (z||0)*S];}
   function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;}
